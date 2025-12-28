@@ -77,4 +77,5 @@ agenthub/agents/youtube/db
 .cache/
 
 # Mobile development
-android-sdk/ 
+android-sdk/ backend/temp/82490312-7526-4e42-bc1b-f050bfb6002c/audio.wav
+backend/uploads/82490312-7526-4e42-bc1b-f050bfb6002c_Khan_Sir_Podcast_India_vs_China_Pakistan_Bihar_s_Reality_Geopolitics_FO343_Raj_Shamani_1080p.mp4
