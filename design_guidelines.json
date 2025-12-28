@@ -1,0 +1,173 @@
+{
+  "identity": {
+    "name": "E1: The Anti-AI Designer",
+    "mission": "Create a 'Director's Cut' aesthetic—dark, precise, and electric. Avoid generic SaaS templates. Fusion of 'Cyberpunk Studio' and 'Swiss Control Room'.",
+    "principles": [
+      "Fusion: Mix Neon Noir with Swiss Grid precision.",
+      "Emotion: The user is the Director; the app is the Studio.",
+      "Content is King: The video content is the hero; UI recedes into the dark.",
+      "Zoom In: Focus on the waveform and the face.",
+      "Negative Space: Use deep black space to create focus."
+    ]
+  },
+  "typography": {
+    "fonts": {
+      "headings": {
+        "family": "Syne, sans-serif",
+        "url": "https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&display=swap",
+        "usage": "Landing page headers, major section titles. Use 'Extra Bold' (800) for impact.",
+        "fallback": "sans-serif"
+      },
+      "body": {
+        "family": "Manrope, sans-serif",
+        "url": "https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap",
+        "usage": "Dashboard UI, buttons, inputs, general text.",
+        "fallback": "sans-serif"
+      },
+      "mono": {
+        "family": "JetBrains Mono, monospace",
+        "url": "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap",
+        "usage": "Timestamps, code snippets, technical data.",
+        "fallback": "monospace"
+      }
+    },
+    "rules": [
+      "Headings > 32px must use tracking-tight.",
+      "Overlines (e.g., 'PROCESSING') must be Uppercase + tracking-widest + text-xs.",
+      "Never use 'Inter' for headings."
+    ]
+  },
+  "colors": {
+    "theme": "dark",
+    "palette": {
+      "background": {
+        "default": "#09090b",
+        "paper": "#18181b",
+        "subtle": "#27272a"
+      },
+      "primary": {
+        "main": "#6366f1",
+        "light": "#818cf8",
+        "dark": "#4f46e5",
+        "contrast": "#ffffff"
+      },
+      "secondary": {
+        "main": "#d946ef",
+        "light": "#e879f9",
+        "dark": "#c026d3",
+        "description": "Used for AI Magic moments and highlights."
+      },
+      "text": {
+        "primary": "#fafafa",
+        "secondary": "#a1a1aa",
+        "muted": "#52525b"
+      },
+      "border": {
+        "default": "rgba(255, 255, 255, 0.1)",
+        "active": "rgba(99, 102, 241, 0.5)"
+      },
+      "status": {
+        "success": "#22c55e",
+        "warning": "#eab308",
+        "error": "#ef4444",
+        "info": "#3b82f6"
+      }
+    },
+    "gradients": {
+      "hero": "linear-gradient(135deg, #6366f1 0%, #d946ef 100%)",
+      "glass": "linear-gradient(180deg, rgba(24, 24, 27, 0.6) 0%, rgba(24, 24, 27, 0.8) 100%)",
+      "glow": "radial-gradient(circle at center, rgba(99, 102, 241, 0.15) 0%, transparent 70%)"
+    }
+  },
+  "layout": {
+    "grid_system": {
+      "marketing": "The 'Tetris' Grid (12 cols, gap-8). Asymmetrical layouts.",
+      "dashboard": "The 'Control Room' Grid (Dense, gap-4). 100% height utilization."
+    },
+    "spacing": {
+      "container_padding": "p-6 md:p-12",
+      "section_gap": "gap-16 md:gap-24",
+      "internal_padding": "p-6"
+    },
+    "radius": {
+      "default": "rounded-lg",
+      "button": "rounded-md",
+      "card": "rounded-xl"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-white hover:bg-primary/90 shadow-[0_0_15px_rgba(99,102,241,0.3)] transition-all hover:scale-[1.02]",
+      "secondary": "bg-secondary/10 text-secondary border border-secondary/20 hover:bg-secondary/20",
+      "ghost": "hover:bg-white/5 text-zinc-300 hover:text-white"
+    },
+    "cards": {
+      "glass": "bg-black/40 backdrop-blur-xl border border-white/10 shadow-2xl",
+      "solid": "bg-zinc-900 border border-white/5 hover:border-white/10 transition-colors"
+    },
+    "inputs": {
+      "default": "bg-zinc-950/50 border-white/10 focus:border-primary/50 focus:ring-1 focus:ring-primary/50 placeholder:text-zinc-600"
+    },
+    "navigation": {
+      "style": "Floating glass dock or sticky top bar with blur.",
+      "link_style": "text-sm font-medium text-zinc-400 hover:text-white transition-colors"
+    }
+  },
+  "visual_enhancers": {
+    "textures": "Use subtle noise overlay (opacity 0.03) on the main background to prevent banding and add 'film grain' feel.",
+    "shadows": {
+      "glow": "0 0 20px -5px rgba(99, 102, 241, 0.3)",
+      "deep": "0 20px 40px -10px rgba(0, 0, 0, 0.5)"
+    },
+    "borders": "Use 'Tracing Beam' effect for active cards (animated gradient border)."
+  },
+  "motion": {
+    "library": "framer-motion",
+    "transitions": {
+      "default": "type: 'spring', stiffness: 300, damping: 30",
+      "slow": "duration: 0.8, ease: [0.16, 1, 0.3, 1]"
+    },
+    "interactions": {
+      "hover": "scale: 1.02, y: -2",
+      "tap": "scale: 0.98"
+    }
+  },
+  "images": {
+    "hero_bg": {
+      "url": "https://images.unsplash.com/photo-1646206346896-14367dee001b?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "alt": "Neon Studio Sign",
+      "usage": "Hero section background with heavy dark overlay (opacity 0.8)."
+    },
+    "dashboard_preview": {
+      "url": "https://images.unsplash.com/photo-1764557175375-9e2bea91530e?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "alt": "Video Editing Interface",
+      "usage": "Feature showcase, tilt-shift effect."
+    },
+    "creator_vibe": {
+      "url": "https://images.unsplash.com/photo-1629733803742-3c5ec2c7c753?crop=entropy&cs=srgb&fm=jpg&q=85",
+      "alt": "Professional Microphone",
+      "usage": "Testimonials or 'For Creators' section."
+    }
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "Stroke width 1.5px for elegance. Use 'Zap' for AI, 'Scissors' for clips, 'Layers' for timeline."
+  },
+  "instructions_to_main_agent": [
+    "1. SETUP: Install 'framer-motion', 'lucide-react', 'clsx', 'tailwind-merge'.",
+    "2. FONTS: Add 'Syne', 'Manrope', and 'JetBrains Mono' to index.html or import in CSS.",
+    "3. THEME: Force DARK MODE by default. Add 'dark' class to html/body.",
+    "4. LAYOUT: Use the 'Control Room' grid for the Dashboard. No wasted space.",
+    "5. COMPONENTS: Customize Shadcn components to match the 'Electric Director' theme (remove rounded-lg, use rounded-md or rounded-sm).",
+    "6. UPLOAD: Make the upload zone massive and interactive (glowing border on drag).",
+    "7. PLAYER: The video player must look professional (custom controls, not default HTML5).",
+    "8. EXPORT: Use a 'confetti' or 'success' animation when export is ready."
+  ],
+  "universal_guidelines": [
+    "Avoid 'AI Slop' - no generic gradients or centered text blocks.",
+    "Use 2-3x more spacing than typical designs.",
+    "Every interaction needs a micro-animation.",
+    "Use 'sonner' for toasts.",
+    "All interactive elements must have 'data-testid'."
+  ]
+}
