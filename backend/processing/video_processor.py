@@ -11,7 +11,7 @@ from datetime import datetime, timezone
 import speech_recognition as sr
 from pydub import AudioSegment
 from pydub.silence import detect_nonsilent
-from moviepy.editor import VideoFileClip, concatenate_videoclips, CompositeVideoClip, TextClip
+from moviepy import VideoFileClip, concatenate_videoclips, CompositeVideoClip, TextClip
 import tempfile
 import shutil
 
